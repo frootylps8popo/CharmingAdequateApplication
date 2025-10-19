@@ -2,14 +2,14 @@ import { useState } from "react";
 import { Slideshow } from "@/components/slideshow";
 import { MusicPlayer } from "@/components/music-player";
 import type { Slide, MusicTrack } from "@shared/schema";
-import image1 from "@assets/stock_images/elegant_vintage_fami_38cc6d01.jpg";
-import image2 from "@assets/stock_images/elegant_vintage_fami_50f39695.jpg";
-import image3 from "@assets/stock_images/elegant_vintage_fami_9b6c1b8b.jpg";
-import image4 from "@assets/stock_images/elegant_vintage_fami_c8c2e354.jpg";
-import image5 from "@assets/stock_images/elegant_vintage_fami_9e7929fc.jpg";
-import image6 from "@assets/stock_images/elegant_vintage_fami_2c3c022e.jpg";
-import image7 from "@assets/stock_images/elegant_vintage_fami_35a9cec0.jpg";
-import image8 from "@assets/stock_images/elegant_vintage_fami_66dd2190.jpg";
+import image1 from "@assets/stock_images/Photo1.jpg";
+import image2 from "@assets/stock_images/Photo2.jpg";
+import image3 from "@assets/stock_images/Photo3.jpg";
+import image4 from "@assets/stock_images/Photo4.jpg";
+import image5 from "@assets/stock_images/Photo5.jpg";
+import image6 from "@assets/stock_images/Photo6.jpg";
+import image7 from "@assets/stock_images/Photo7.jpg";
+import image8 from "@assets/stock_images/Photo8.jpg";
 
 export default function Home() {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -19,58 +19,57 @@ export default function Home() {
     {
       id: 1,
       imageUrl: image1,
-      title: "Happy Birthday Dad!",
-      paragraph: "Today we celebrate you - a man who has given us so much love, wisdom, and joy. Your strength and kindness have shaped our lives in countless beautiful ways.",
-      caption: "A lifetime of memories"
+      title: "Happy Birthday Dad!! Wohoooo",
+      paragraph:"HAPPY BIRTHDAY DAD!!!!! I wish I was there to celebrate with you but nonetheless I hope you enjoy your birthday with the people around you"
     },
     {
       id: 2,
       imageUrl: image2,
-      title: "Your Guiding Light",
-      paragraph: "Through every challenge and triumph, you've been our rock. Your unwavering support and gentle guidance have helped us become who we are today.",
-      caption: "Always there for us"
+      title: "Your spoiled daughter",
+      paragraph: "You've always been one to give gifts to me as always, hehe. One day I promise to give you something you'll appreciate spending my own money.",
+      caption: "Gift(SOON! or.. later"
     },
     {
       id: 3,
       imageUrl: image3,
-      title: "Cherished Moments",
-      paragraph: "From early morning breakfasts to late-night conversations, every moment with you is a treasure. Your laughter fills our home with warmth and happiness.",
-      caption: "Making memories together"
+      title: "Virtual hug!",
+      paragraph: "Hugs and kisses from Snoopy (Me!) to you. Hopefully to your next birthday, I'll be there to celebrate it all with you. I miss you all very much. I miss the gala, the outings, I miss having all of us together. I wish you a great year and an even greater next year!",
+      caption: "Virtual kisses!"
     },
     {
       id: 4,
       imageUrl: image4,
-      title: "A Life Well Lived",
-      paragraph: "Your dedication to family, your passion for life, and your generous heart inspire us every day. You've shown us what it means to live with purpose and love.",
-      caption: "Living with purpose"
+      title: "I love you from the moon and back!",
+      paragraph: "I love you, dad! I'm thankful to have you and mom as my parents. Wag kayo mag-away I love both of you very much and I wish to be with you guys soon ",
+      caption: "Live with love, not hate or judgement"
     },
     {
       id: 5,
       imageUrl: image5,
-      title: "Wisdom & Grace",
-      paragraph: "Your words of wisdom echo in our minds, guiding our decisions and shaping our values. Thank you for being our teacher, mentor, and friend.",
-      caption: "Words to live by"
+      title: "Stay healthy!",
+      paragraph: "I miss my snack buddy. I miss when we would wake up early and go on your motorbike just to go and eat outside for breakfast. I hope you're staying healthy there and excercising even without me, Do you still remember when we would work out together? hehe.",
+      caption: "Don't get hospitalized anymore!"
     },
     {
       id: 6,
       imageUrl: image6,
-      title: "Endless Adventures",
-      paragraph: "Every adventure with you is unforgettable. Whether exploring new places or enjoying quiet moments at home, you make every experience special.",
-      caption: "Adventures together"
+      title: "Flying there!",
+      paragraph: "One more I love you message because I haven't said it to you guys in a while, atleast to you. I always say I love you to mom, never to you. I don't have an answer to why but I am saying it now. and soon enough, you'll hear me say it to you face-to-face, dad!",
+      caption: "ILY"
     },
     {
       id: 7,
       imageUrl: image7,
-      title: "Your Legacy",
-      paragraph: "The love and values you've instilled in us will echo through generations. Your legacy is not just in what you've accomplished, but in the hearts you've touched.",
-      caption: "A lasting impact"
+      title: "I LOVE MY DAD",
+      paragraph: "I both love you and mom equally, at full and max limit. I hope you never forget that. I really wish I was there to say that to you",
+      caption: "Soon"
     },
     {
       id: 8,
       imageUrl: image8,
-      title: "Here's to You",
-      paragraph: "On this special day, we celebrate everything you are and all that you mean to us. May this year bring you as much joy as you've given to everyone around you. We love you, Dad!",
-      caption: "With all our love"
+      title: "Papa bear, Mama bear, Baby bear",
+      paragraph: "I'm thankful to have you both as my parents. Don't fight too much, okay? Control your anger and no one hurt each other. I don't want to ever lose both of you. Don't get old too quickly you still are yet to meet your youngest daughter's future wife. Dapat you and mom will be there sa wedding ko sa future so stay strong and healthy for me HEHE",
+      caption: "and for one last time... Happy birthday, dad."
     }
   ];
 

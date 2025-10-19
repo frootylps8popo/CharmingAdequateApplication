@@ -41,7 +41,7 @@ export default function Home() {
       imageUrl: image4,
       title: "I love you from the moon and back!",
       paragraph: "I love you, dad! I'm thankful to have you and mom as my parents. Wag kayo mag-away I love both of you very much and I wish to be with you guys soon ",
-      caption: "Live with love, not hate or judgement"
+      caption: "Papa y Mama"
     },
     {
       id: 5,
@@ -80,8 +80,8 @@ export default function Home() {
     {
       id: 1,
       title: "Birthday Music",
-      artist: "Replace with your song",
-      url: "/music/birthday-song.mp3"
+      artist: "Too tired to find a bday song",
+      url: "/music/bit.mp3"
     }
   ];
 

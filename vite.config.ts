@@ -33,6 +33,11 @@ export default defineConfig({
   },
   server: {
     host: '0.0.0.0',
+    hmr: {
+      protocol: 'wss',
+      host: '0.0.0.0',
+      clientPort: 443,
+    },
     fs: {
       strict: true,
       deny: ["**/.*"],

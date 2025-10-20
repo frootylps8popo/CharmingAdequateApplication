@@ -10,7 +10,7 @@ interface MusicPlayerProps {
 
 export function MusicPlayer({ tracks }: MusicPlayerProps) {
   const [isPlaying, setIsPlaying] = useState(false);
-  const [isMuted, setIsMuted] = useState(false);
+  const [isMuted, setIsMuted] = useState(true);
   const [currentTrack] = useState(0);
   const [hasAudioError, setHasAudioError] = useState(false);
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -66,13 +66,19 @@ export function MusicPlayer({ tracks }: MusicPlayerProps) {
     audio.addEventListener("ended", handleEnded);
     audio.addEventListener("error", handleError);
 
-    // Attempt to autoplay background music
-    // Note: May be blocked by browser autoplay policy
+    // Start muted to bypass autoplay restrictions
+    audio.muted = true;
     audio.play().then(() => {
       setIsPlaying(true);
+      // Unmute after a brief delay
+      setTimeout(() => {
+        audio.muted = false;
+        setIsMuted(false);
+      }, 100);
     }).catch(() => {
-      // Autoplay prevented - user will need to click play
+      // Autoplay prevented
       setIsPlaying(false);
+      setIsMuted(false);
     });
 
     return () => {
@@ -83,7 +89,7 @@ export function MusicPlayer({ tracks }: MusicPlayerProps) {
 
   return (
     <>
-      <audio ref={audioRef} src={track.url} loop />
+      <audio ref={audioRef} src={track.url} loop autoPlay muted />
       
       <div className="fixed bottom-6 right-6 z-50">
         <div 
